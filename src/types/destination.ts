@@ -1,9 +1,10 @@
-export interface EventItem {
+export interface DestinationItem {
   id: string;
   title: string;
+  category: string;
   location: string;
-  date: string;
-  price: string;
+  rating: number;
   description: string;
   imageUrl: string;
+  isFeatured: boolean;
 }
