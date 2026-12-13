@@ -25,9 +25,9 @@ export default function FeedbackScreen() {
     reset,
     formState: { isSubmitting },
   } = useForm<FeedbackFormData>({
-    // `.default(false)` makes the schema input optional, while the form data type
-    // (z.infer) is the parsed output. RHF values always include the default, so the
-    // resolver can safely be treated as operating on FeedbackFormData.
+    // `.default(false)` makes the schema input optional, while FeedbackFormData is
+    // the parsed output. Form values always include the default, so the resolver can
+    // safely operate on FeedbackFormData.
     resolver: zodResolver(feedbackSchema) as unknown as Resolver<FeedbackFormData>,
     defaultValues: {
       name: '',
@@ -125,7 +125,11 @@ export default function FeedbackScreen() {
                           onPress={() => onChange(starValue)}
                           hitSlop={4}
                           style={({ pressed }) => [styles.starButton, pressed && styles.pressed]}>
-                          <Text style={[styles.star, isActive ? styles.starActive : styles.starInactive]}>
+                          <Text
+                            style={[
+                              styles.star,
+                              isActive ? styles.starActive : styles.starInactive,
+                            ]}>
                             ★
                           </Text>
                         </Pressable>

@@ -1,5 +1,6 @@
 import { z } from 'zod';
 
+// Note: zod v4 replaced `required_error` with `error`. The same messages are applied.
 export const feedbackSchema = z.object({
   name: z
     .string({ error: "Ім'я обов'язкове" })
