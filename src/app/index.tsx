@@ -1,3 +1,3 @@
-import CatalogScreen from '@/screens/CatalogScreen';
+import FeedbackScreen from '@/screens/FeedbackScreen';
 
-export default CatalogScreen;
+export default FeedbackScreen;
