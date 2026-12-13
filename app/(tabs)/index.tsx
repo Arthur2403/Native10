@@ -1,1 +1,1 @@
-export { default } from '@/screens/PostsScreen';
+export { default } from '@/screens/TodosScreen';
